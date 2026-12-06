@@ -1,0 +1,12 @@
+{
+    "name": "Ganancia de fruta",
+    "short_name": "Ganancia",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f3f6f1",
+    "theme_color": "#1b5e20",
+    "icons": [
+        { "src": "icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    ]
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1b5e20">
+    <title>Ganancia de fruta</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icono.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="barra">
+    <div class="barra-interna">
+        <a class="marca" href="#inicio">🍎 Ganancia de fruta</a>
+        <nav class="menu" id="menu">
+            <a href="#inicio" data-vista="inicio">Inicio</a>
+            <a href="#viajes" data-vista="viajes">Viajes</a>
+            <a href="#reporte" data-vista="reporte">Reporte</a>
+            <a href="#respaldo" data-vista="respaldo">Respaldo</a>
+        </nav>
+    </div>
+</header>
+
+<main class="contenedor" id="contenido"></main>
+
+<footer class="pie">
+    Sistema de ganancia de fruta · tus datos se guardan en este dispositivo
+</footer>
+
+<!-- Cuadro de confirmación -->
+<dialog id="dialogo-confirmar" class="dialogo">
+    <div class="dialogo-caja">
+        <h3 id="dialogo-titulo">¿Eliminar?</h3>
+        <p id="dialogo-texto"></p>
+        <div class="dialogo-botones">
+            <button type="button" class="btn btn-gris" id="dialogo-cancelar">Cancelar</button>
+            <button type="button" class="btn btn-peligro" id="dialogo-aceptar">Sí, eliminar</button>
+        </div>
+    </div>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/modelos.js"></script>
+<script src="js/calculadora.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
